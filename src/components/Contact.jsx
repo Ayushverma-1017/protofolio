@@ -69,7 +69,7 @@ export default function Contact() {
 
               {/* LinkedIn */}
               <a
-                href="https://www.linkedin.com/in/ayush-kumar-verma-3107/"
+                href="https://www.linkedin.com/in/ayush-kumar-verma-842807274?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 glass rounded-2xl glass-hover"
