@@ -85,7 +85,7 @@ export default function Contact() {
 
               {/* GitHub */}
               <a
-                href="https://github.com/Ayushverma-3107"
+                href="https://github.com/Ayushverma-1017"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 glass rounded-2xl glass-hover"
