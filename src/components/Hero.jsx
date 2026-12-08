@@ -121,7 +121,7 @@ export default function Hero({ onOpenResume }) {
                   <span className="profile-card__index">01</span>
                   <span className="profile-card__portrait-ring">
                     <img
-                      src="/ayush-portrait.jpg"
+                      src={`${import.meta.env.BASE_URL}ayush-portrait.jpg`}
                       alt="Portrait of Ayush Kumar Verma"
                       className="profile-card__image"
                       fetchPriority="high"
